@@ -3,6 +3,8 @@ import sys
 import subprocess
 import tempfile
 
+import utils.transport
+import utils.session
 def get_used_characters(search_dirs):
     # Start with basic printable ASCII characters (space to tilde)
     chars = set(chr(i) for i in range(32, 127))
